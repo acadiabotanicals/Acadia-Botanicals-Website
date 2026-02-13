@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <div className="container-campaign py-12 md:py-16 max-w-3xl">
         <div className="prose prose-lg max-w-none">
           <p className="text-gray-700 leading-relaxed mb-6">
-            Santos for Congress (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) is committed to protecting
+            Megens-Sedor for Congress (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) is committed to protecting
             the privacy of our supporters. This Privacy Policy explains how we collect, use, and
             safeguard your personal information.
           </p>

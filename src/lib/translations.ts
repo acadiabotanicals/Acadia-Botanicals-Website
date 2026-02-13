@@ -27,7 +27,7 @@ export const translations: Record<Locale, Record<string, string>> = {
 
     // Bio
     'bio.heading': 'Meet Your Neighbor',
-    'bio.intro': 'Maria Santos isn\'t a career politician. She\'s a nurse, a union member, and a lifelong resident of Rochester who\'s tired of seeing working families squeezed by a system rigged for the wealthy.',
+    'bio.intro': 'Sebastian Megens-Sedor isn\'t a career politician. He\'s a nurse, a union member, and a lifelong resident of Rochester who\'s tired of seeing working families squeezed by a system rigged for the wealthy.',
     'bio.cta': 'Read Our Story',
 
     // Issues
@@ -49,7 +49,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     'signup.privacy': 'We respect your privacy. Unsubscribe at any time.',
 
     // Footer
-    'footer.paidFor': 'Paid for by Santos for Congress. Not authorized by any candidate or candidate\'s committee.',
+    'footer.paidFor': 'Paid for by Megens-Sedor for Congress. Not authorized by any candidate or candidate\'s committee.',
     'footer.privacy': 'Privacy Policy',
     'footer.contact': 'Contact Us',
     'footer.press': 'Press Inquiries',
@@ -111,8 +111,8 @@ export const translations: Record<Locale, Record<string, string>> = {
     'counter.doors': 'Puertas Tocadas',
 
     // Bio
-    'bio.heading': 'Conoce a Tu Vecina',
-    'bio.intro': 'Maria Santos no es una politica profesional. Es enfermera, miembro de sindicato y residente de Rochester toda su vida, cansada de ver a las familias trabajadoras aplastadas por un sistema manipulado para los ricos.',
+    'bio.heading': 'Conoce a Tu Vecino',
+    'bio.intro': 'Sebastian Megens-Sedor no es un politico profesional. Es enfermero, miembro de sindicato y residente de Rochester toda su vida, cansado de ver a las familias trabajadoras aplastadas por un sistema manipulado para los ricos.',
     'bio.cta': 'Lee Nuestra Historia',
 
     // Issues
@@ -134,7 +134,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     'signup.privacy': 'Respetamos tu privacidad. Cancela en cualquier momento.',
 
     // Footer
-    'footer.paidFor': 'Pagado por Santos para el Congreso. No autorizado por ningun candidato o comite de candidato.',
+    'footer.paidFor': 'Pagado por Megens-Sedor para el Congreso. No autorizado por ningun candidato o comite de candidato.',
     'footer.privacy': 'Politica de Privacidad',
     'footer.contact': 'Contacto',
     'footer.press': 'Consultas de Prensa',

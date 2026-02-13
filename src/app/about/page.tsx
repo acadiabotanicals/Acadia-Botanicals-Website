@@ -103,7 +103,7 @@ export default function AboutPage() {
                 <div className="absolute bottom-0 left-0 w-full h-2 bg-red" />
               </div>
               <p className="text-sm text-gray-500 mt-3 text-center italic">
-                Maria on the picket line with SEIU nurses at Strong Memorial Hospital, 2023.
+                Sebastian on the picket line with SEIU nurses at Strong Memorial Hospital, 2023.
               </p>
             </div>
 
@@ -119,42 +119,42 @@ export default function AboutPage() {
               <div className="space-y-5 text-gray-700 leading-relaxed text-base md:text-lg">
                 <p>
                   <strong className="text-navy">{CAMPAIGN.name}</strong> was born and raised right here
-                  in Rochester. The daughter of a nursing home worker and a janitor, Maria grew up in a
-                  household where both her parents worked full time and still struggled to make ends
-                  meet. She knows what it means to grow up working class in this country — the pride,
+                  in Rochester. The son of a nursing home worker and a janitor, Sebastian grew up in a
+                  household where both his parents worked full time and still struggled to make ends
+                  meet. He knows what it means to grow up working class in this country — the pride,
                   the resilience, and the injustice of a system that takes everything from the people
                   who give the most.
                 </p>
 
                 <p>
-                  When Maria was twelve, her mother was diagnosed with cancer. Her mother had no health
+                  When Sebastian was twelve, his mother was diagnosed with cancer. His mother had no health
                   insurance. The bills piled up — tens of thousands of dollars for treatment that should
-                  have been a right. Maria watched her family nearly lose everything. That experience
-                  shaped her life. It shaped her belief that no family should ever have to choose between
+                  have been a right. Sebastian watched his family nearly lose everything. That experience
+                  shaped his life. It shaped his belief that no family should ever have to choose between
                   getting the care they need and keeping a roof over their heads.
                 </p>
 
                 <p>
-                  Maria put herself through nursing school and has spent the last fifteen years as a
-                  registered nurse at Strong Memorial Hospital, caring for families just like hers. She
-                  joined SEIU 1199 on day one and became a shop steward because she understood that
-                  workers have power only when they stand together. She has been on the front lines of
+                  Sebastian put himself through nursing school and has spent the last fifteen years as a
+                  registered nurse at Strong Memorial Hospital, caring for families just like his. He
+                  joined SEIU 1199 on day one and became a shop steward because he understood that
+                  workers have power only when they stand together. He has been on the front lines of
                   every fight — for safe staffing ratios, for fair wages, against the hospital
                   administrators who prioritize profits over patients.
                 </p>
 
                 <p>
-                  Outside the hospital, Maria has been a tireless community organizer. She helped lead
+                  Outside the hospital, Sebastian has been a tireless community organizer. He helped lead
                   the fight against hospital closures on Rochester&apos;s east side that would have left
-                  Black and brown neighborhoods without access to emergency care. She has stood with
-                  tenants fighting illegal evictions and predatory landlords. She has knocked on
+                  Black and brown neighborhoods without access to emergency care. He has stood with
+                  tenants fighting illegal evictions and predatory landlords. He has knocked on
                   thousands of doors to build the kind of multiracial, working-class movement that can
                   actually change things.
                 </p>
 
                 <p className="text-navy font-semibold text-lg md:text-xl border-l-4 border-red pl-5 py-1">
-                  Maria is not a career politician. She&apos;s never taken a dime from a corporate PAC.
-                  She&apos;s a nurse, a neighbor, a union member, and a mother who believes that the
+                  Sebastian is not a career politician. He&apos;s never taken a dime from a corporate PAC.
+                  He&apos;s a nurse, a neighbor, a union member, and a father who believes that the
                   people of {CAMPAIGN.district} deserve a representative who actually fights for them.
                 </p>
               </div>
@@ -170,7 +170,7 @@ export default function AboutPage() {
         <div className="container-campaign">
           <div className="max-w-3xl mx-auto">
             <span className="text-red font-bold uppercase tracking-widest text-sm">
-              In Maria&apos;s Words
+              In Sebastian&apos;s Words
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-navy mt-3 mb-8">
               Why I&apos;m Running

@@ -90,7 +90,7 @@ function ShareButtons({
     ? `${window.location.origin}/issues#${id}`
     : `/issues#${id}`;
   const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
-    `${title} - Maria Santos for NY-25`
+    `${title} - Sebastian Megens-Sedor for NY-25`
   )}&url=${encodeURIComponent(pageUrl)}`;
   const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(
     pageUrl

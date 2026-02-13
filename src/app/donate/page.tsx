@@ -321,7 +321,7 @@ export default function DonatePage() {
             {t('donate.legal')}
           </p>
           <p className="font-sans text-gray-300 text-xs text-center mt-3">
-            Paid for by Santos for Congress
+            Paid for by Megens-Sedor for Congress
           </p>
         </div>
       </section>

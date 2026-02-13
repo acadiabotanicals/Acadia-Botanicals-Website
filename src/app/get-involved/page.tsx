@@ -232,7 +232,7 @@ export default function GetInvolvedPage() {
                     value={formData.firstName}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 rounded-lg border-2 border-navy-100 bg-white text-navy placeholder-navy-200 font-medium focus:outline-none focus:border-red focus:ring-2 focus:ring-red/20 transition-colors"
-                    placeholder="Maria"
+                    placeholder="Sebastian"
                   />
                 </div>
                 <div>
@@ -250,7 +250,7 @@ export default function GetInvolvedPage() {
                     value={formData.lastName}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 rounded-lg border-2 border-navy-100 bg-white text-navy placeholder-navy-200 font-medium focus:outline-none focus:border-red focus:ring-2 focus:ring-red/20 transition-colors"
-                    placeholder="Santos"
+                    placeholder="Megens-Sedor"
                   />
                 </div>
               </div>

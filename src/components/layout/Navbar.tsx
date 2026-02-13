@@ -24,7 +24,7 @@ export default function Navbar() {
       <div className="container-campaign">
         <nav className="flex items-center justify-between h-16 md:h-20" aria-label="Main navigation">
           <Link href="/" className="flex items-center gap-2 font-heading font-bold text-xl md:text-2xl">
-            <span className="text-sunshine">Santos</span>
+            <span className="text-sunshine">Megens-Sedor</span>
             <span className="text-white">for Congress</span>
           </Link>
 

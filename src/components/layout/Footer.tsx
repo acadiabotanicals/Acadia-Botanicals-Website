@@ -41,7 +41,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <h4 className="font-heading text-2xl font-bold mb-3">
-              <span className="text-sunshine">Santos</span> for Congress
+              <span className="text-sunshine">Megens-Sedor</span> for Congress
             </h4>
             <p className="text-white/70 text-sm leading-relaxed mb-4">
               A multiracial, multigenerational, working-class campaign for {CAMPAIGN.districtFull}.
@@ -90,7 +90,7 @@ export default function Footer() {
           <div>
             <h5 className="font-bold text-sm uppercase tracking-wider mb-4 text-sunshine">Quick Links</h5>
             <ul className="space-y-2">
-              <li><Link href="/about" className="text-white/70 hover:text-white transition-colors text-sm">About Maria</Link></li>
+              <li><Link href="/about" className="text-white/70 hover:text-white transition-colors text-sm">About Sebastian</Link></li>
               <li><Link href="/issues" className="text-white/70 hover:text-white transition-colors text-sm">The Issues</Link></li>
               <li><Link href="/events" className="text-white/70 hover:text-white transition-colors text-sm">Events</Link></li>
               <li><Link href="/news" className="text-white/70 hover:text-white transition-colors text-sm">News</Link></li>

@@ -1,20 +1,20 @@
 export const CAMPAIGN = {
-  name: 'Maria Santos',
+  name: 'Sebastian Megens-Sedor',
   district: 'NY-25',
   districtFull: 'New York\'s 25th Congressional District',
   party: 'Democratic Socialist',
   slogan: 'They Have the Money. We Have the People.',
   tagline: 'Not me, us.',
-  website: 'https://santosforny25.com',
-  email: 'info@santosforny25.com',
-  pressEmail: 'press@santosforny25.com',
+  website: 'https://megenssedorforny25.com',
+  email: 'info@megenssedorforny25.com',
+  pressEmail: 'press@megenssedorforny25.com',
   phone: '(585) 555-0125',
 
   social: {
-    twitter: 'https://twitter.com/SantosForNY25',
-    instagram: 'https://instagram.com/SantosForNY25',
-    facebook: 'https://facebook.com/SantosForNY25',
-    tiktok: 'https://tiktok.com/@SantosForNY25',
+    twitter: 'https://twitter.com/MegensSedorNY25',
+    instagram: 'https://instagram.com/MegensSedorNY25',
+    facebook: 'https://facebook.com/MegensSedorForNY25',
+    tiktok: 'https://tiktok.com/@MegensSedorNY25',
   },
 
   stats: {
@@ -24,8 +24,8 @@ export const CAMPAIGN = {
     doorsKnocked: 48721,
   },
 
-  actblueUrl: 'https://secure.actblue.com/donate/santos-for-ny25',
-  actionNetworkUrl: 'https://actionnetwork.org/forms/santos-volunteer',
+  actblueUrl: 'https://secure.actblue.com/donate/megens-sedor-for-ny25',
+  actionNetworkUrl: 'https://actionnetwork.org/forms/megens-sedor-volunteer',
 };
 
 export const ISSUES = [
@@ -124,7 +124,7 @@ export const EVENTS = [
     location: 'Rochester Central Library, 115 South Ave, Rochester, NY',
     type: 'Town Hall' as const,
     virtual: false,
-    description: 'Join Maria Santos and local healthcare workers for an open town hall on Medicare for All and what it means for families in NY-25.',
+    description: 'Join Sebastian Megens-Sedor and local healthcare workers for an open town hall on Medicare for All and what it means for families in NY-25.',
   },
   {
     id: '2',
@@ -164,7 +164,7 @@ export const EVENTS = [
     location: 'Private Residence (address provided after RSVP)',
     type: 'House Party' as const,
     virtual: false,
-    description: 'An intimate gathering to meet Maria, hear her vision, and ask questions. Bring your neighbors! Light refreshments served.',
+    description: 'An intimate gathering to meet Sebastian, hear his vision, and ask questions. Bring your neighbors! Light refreshments served.',
   },
   {
     id: '6',
@@ -181,34 +181,34 @@ export const EVENTS = [
 export const NEWS_POSTS = [
   {
     id: '1',
-    title: 'Santos Campaign Raises $250K in First Week - Average Donation $22',
+    title: 'Megens-Sedor Campaign Raises $250K in First Week - Average Donation $22',
     date: '2025-02-20',
     category: 'Press Release' as const,
-    excerpt: 'In a powerful show of grassroots support, the Santos for Congress campaign raised over $250,000 in its first week, with an average donation of just $22. Not a single dollar came from corporate PACs.',
-    content: 'The Santos for Congress campaign announced today that it raised $250,000 in its first week of operation, powered entirely by small-dollar grassroots contributions. The average donation was just $22, with over 11,000 individual contributions from across New York\'s 25th Congressional District and supporters nationwide.',
+    excerpt: 'In a powerful show of grassroots support, the Megens-Sedor for Congress campaign raised over $250,000 in its first week, with an average donation of just $22. Not a single dollar came from corporate PACs.',
+    content: 'The Megens-Sedor for Congress campaign announced today that it raised $250,000 in its first week of operation, powered entirely by small-dollar grassroots contributions. The average donation was just $22, with over 11,000 individual contributions from across New York\'s 25th Congressional District and supporters nationwide.',
   },
   {
     id: '2',
-    title: 'Rochester Teachers Union Endorses Santos Campaign',
+    title: 'Rochester Teachers Union Endorses Megens-Sedor Campaign',
     date: '2025-02-28',
     category: 'Endorsement' as const,
-    excerpt: 'The Rochester Teachers Association, representing over 3,000 educators, has endorsed Maria Santos\' campaign for Congress, citing her commitment to fully funding public education.',
-    content: 'The Rochester Teachers Association voted overwhelmingly to endorse Maria Santos for Congress. RTA President James Williams called Santos "a champion for public education who understands that our students\' futures depend on investing in schools, not privatization schemes."',
+    excerpt: 'The Rochester Teachers Association, representing over 3,000 educators, has endorsed Sebastian Megens-Sedor\'s campaign for Congress, citing his commitment to fully funding public education.',
+    content: 'The Rochester Teachers Association voted overwhelmingly to endorse Sebastian Megens-Sedor for Congress. RTA President James Williams called Megens-Sedor "a champion for public education who understands that our students\' futures depend on investing in schools, not privatization schemes."',
   },
   {
     id: '3',
     title: 'From the Trail: Why I\'m Running',
     date: '2025-03-05',
     category: 'From the Trail' as const,
-    excerpt: 'A personal message from Maria Santos about what drives this campaign - and why she believes working people can win.',
+    excerpt: 'A personal message from Sebastian Megens-Sedor about what drives this campaign - and why he believes working people can win.',
     content: 'When I was twelve years old, my mother was diagnosed with cancer. She worked two jobs - one at a nursing home, one cleaning office buildings at night. She had no health insurance. The bills nearly destroyed our family. That experience shaped everything I believe about what this country owes to the people who make it run.',
   },
   {
     id: '4',
-    title: 'Santos Unveils Green New Job Guarantee Plan for Western NY',
+    title: 'Megens-Sedor Unveils Green New Job Guarantee Plan for Western NY',
     date: '2025-03-10',
     category: 'Policy' as const,
     excerpt: 'A bold plan to create 15,000 good-paying union jobs in Western New York through clean energy manufacturing, building retrofits, and public transit expansion.',
-    content: 'Maria Santos today released a detailed plan to bring a Green New Job Guarantee to Western New York, projecting the creation of 15,000 good-paying union jobs in clean energy manufacturing, building efficiency retrofits, and public transit expansion across the region.',
+    content: 'Sebastian Megens-Sedor today released a detailed plan to bring a Green New Job Guarantee to Western New York, projecting the creation of 15,000 good-paying union jobs in clean energy manufacturing, building efficiency retrofits, and public transit expansion across the region.',
   },
 ];

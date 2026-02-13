@@ -250,10 +250,10 @@ export default function NewsPage() {
             For press inquiries, interview requests, or media credentials, contact our communications team.
           </p>
           <a
-            href="mailto:press@santosforny25.com"
+            href="mailto:press@megenssedorforny25.com"
             className="inline-block bg-sunshine text-navy font-extrabold py-4 px-10 rounded-lg text-lg hover:bg-sunshine-300 transition-colors duration-200 shadow-lg hover:shadow-xl"
           >
-            press@santosforny25.com
+            press@megenssedorforny25.com
           </a>
         </div>
       </section>

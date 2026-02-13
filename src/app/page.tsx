@@ -209,7 +209,7 @@ export default function HomePage() {
             {/* Photo placeholder */}
             <div className="order-2 md:order-1">
               <div className="aspect-[4/3] rounded-2xl bg-navy-200 flex items-center justify-center text-navy-400 text-center px-6 shadow-lg">
-                <p className="font-medium text-lg">Photo of Maria with community members</p>
+                <p className="font-medium text-lg">Photo of Sebastian with community members</p>
               </div>
             </div>
 
