@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Santos for Congress - NY-25 Campaign Website
+
+A modern, grassroots political campaign website for New York's 25th Congressional District. Built with Next.js, TypeScript, and Tailwind CSS.
+
+## Overview
+
+This is a people-powered campaign website designed to be authentic, energetic, and accessible. It prioritizes mobile-first responsive design, fast loading times, and WCAG 2.1 AA accessibility compliance.
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **UI Primitives**: Radix UI
+
+## Pages
+
+| Page | Route | Description |
+|------|-------|-------------|
+| Homepage | `/` | Hero, grassroots counter, candidate bio, featured issues, events, email signup |
+| About | `/about` | Candidate biography, campaign values, why she's running |
+| Issues | `/issues` | All policy positions with detailed content |
+| Get Involved | `/get-involved` | Volunteer signup form, ways to help, downloadable resources |
+| Donate | `/donate` | Donation form with suggested amounts, no-PAC pledge |
+| Events | `/events` | Calendar of events with filtering and RSVP |
+| News | `/news` | Campaign updates, press releases, endorsements |
+| Privacy | `/privacy` | Privacy policy |
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+
+- npm, yarn, or pnpm
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone <repo-url>
+cd santos-for-congress
+
+# Install dependencies
+npm install
+
+# Copy environment variables
+cp .env.example .env.local
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Configuration
 
-To learn more about Next.js, take a look at the following resources:
+### Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Copy `.env.example` to `.env.local` and fill in your values:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` - Google Analytics measurement ID
+- `MAILCHIMP_API_KEY` / `MAILCHIMP_LIST_ID` - For email signup integration
+- `ACTBLUE_FORM_ID` - For donation processing via ActBlue
+- `ACTION_NETWORK_API_KEY` - For volunteer signup integration
 
-## Deploy on Vercel
+### Updating Content
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Campaign content is centralized in two files:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **`src/lib/constants.ts`** - Campaign info, issues, events, and news posts. Update this file to change policy positions, add events, or post news.
+- **`src/lib/translations.ts`** - All UI text in English and Spanish. Update this file to change messaging or add translations.
+
+### Integrations
+
+#### ActBlue (Donations)
+Update `CAMPAIGN.actblueUrl` in `src/lib/constants.ts` with your ActBlue form URL. The donate page includes suggested amounts and monthly recurring options.
+
+#### Action Network (Volunteer Signups)
+Update `CAMPAIGN.actionNetworkUrl` in `src/lib/constants.ts`. The volunteer form in `/get-involved` is ready to connect.
+
+#### Mailchimp (Email Signups)
+Add your Mailchimp API integration in the email signup form handlers (found in Footer and Homepage components). Forms are pre-built with email validation.
+
+#### Google Analytics
+Set `NEXT_PUBLIC_GA_MEASUREMENT_ID` in your environment variables. Add the GA script to `src/app/layout.tsx`.
+
+## Features
+
+- **Spanish Language Toggle** - Full Spanish translation support via language context
+- **Mobile-First Responsive Design** - Optimized for phones, tablets, and desktop
+- **Accessibility** - Skip-to-content link, semantic HTML, ARIA labels, focus indicators, color contrast compliance
+- **Social Sharing** - Share buttons on issues pages
+- **Grassroots Counter** - Animated stats showing donor/volunteer counts
+- **Event Filtering** - Filter events by type and virtual/in-person
+- **News Categories** - Filter news by press releases, endorsements, policy, trail updates
+
+## Deployment
+
+### Vercel (Recommended)
+
+1. Push to GitHub
+2. Import project in Vercel
+3. Set environment variables
+4. Deploy
+
+### Other Platforms
+
+The site is a standard Next.js application and can be deployed to any platform that supports Node.js:
+
+- **Netlify**: Use the Next.js plugin
+- **AWS Amplify**: Supports Next.js apps
+- **Docker**: Build with `next build` and serve with `next start`
+- **Static Export**: Add `output: 'export'` to `next.config.mjs` for static hosting
+
+## Legal
+
+Paid for by Santos for Congress. Not authorized by any candidate or candidate's committee.

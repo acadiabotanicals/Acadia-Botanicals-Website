@@ -1,155 +1,112 @@
-"use client"
+'use client';
 
-import React, { useState, useEffect } from 'react'
-import Link from 'next/link'
-import { usePathname } from 'next/navigation'
-import { ShoppingBag, User, Menu, Search, Leaf } from 'lucide-react'
-import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
-import { Sheet, SheetContent, SheetTrigger, SheetTitle } from '@/components/ui/sheet'
-import { useCartStore } from '@/store/cart'
-import { cn } from '@/lib/utils'
+import { useState } from 'react';
+import Link from 'next/link';
+import { Menu, X, Globe } from 'lucide-react';
+import { useLanguage } from '@/lib/language-context';
+import { CAMPAIGN } from '@/lib/constants';
 
-const NAV_LINKS = [
-  { href: '/products', label: 'Shop' },
-  { href: '/stores', label: 'Stores' },
-  { href: '/about', label: 'About' },
-  { href: '/blog', label: 'Blog' },
-]
+export default function Navbar() {
+  const [isOpen, setIsOpen] = useState(false);
+  const { locale, setLocale, t } = useLanguage();
 
-export function Navbar() {
-  const [scrolled, setScrolled] = useState(false)
-  const [mobileOpen, setMobileOpen] = useState(false)
-  const pathname = usePathname()
-  const itemCount = useCartStore((s) => s.getItemCount())
-  const setCartOpen = useCartStore((s) => s.setIsOpen)
-
-  useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20)
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
-
-  const isHome = pathname === '/'
+  const navLinks = [
+    { href: '/', label: t('nav.home') },
+    { href: '/about', label: t('nav.about') },
+    { href: '/issues', label: t('nav.issues') },
+    { href: '/get-involved', label: t('nav.getInvolved') },
+    { href: '/events', label: t('nav.events') },
+    { href: '/news', label: t('nav.news') },
+  ];
 
   return (
-    <header
-      className={cn(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        scrolled || !isHome
-          ? 'bg-cream/95 backdrop-blur-md shadow-sm border-b border-cream-300'
-          : 'bg-transparent'
-      )}
-    >
-      <nav className="container-wide flex items-center justify-between h-16 md:h-20" aria-label="Main navigation">
-        {/* Mobile menu */}
-        <div className="md:hidden">
-          <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" aria-label="Open menu">
-                <Menu className={cn("h-5 w-5", !scrolled && isHome ? "text-cream" : "text-charcoal")} />
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="left" className="w-[300px] bg-cream">
-              <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
-              <div className="flex flex-col gap-1 mt-8">
-                {NAV_LINKS.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    onClick={() => setMobileOpen(false)}
-                    className={cn(
-                      'px-4 py-3 text-lg font-serif font-medium rounded-md transition-colors',
-                      pathname === link.href
-                        ? 'bg-forest text-cream'
-                        : 'text-charcoal hover:bg-cream-300'
-                    )}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-                <div className="border-t border-cream-300 my-4" />
-                <Link
-                  href="/account"
-                  onClick={() => setMobileOpen(false)}
-                  className="px-4 py-3 text-lg font-serif font-medium text-charcoal hover:bg-cream-300 rounded-md"
-                >
-                  Account
-                </Link>
-              </div>
-            </SheetContent>
-          </Sheet>
-        </div>
-
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
-          <Leaf className={cn(
-            "h-6 w-6 transition-colors",
-            !scrolled && isHome ? "text-gold" : "text-forest"
-          )} />
-          <div className="flex flex-col">
-            <span className={cn(
-              "font-serif text-xl md:text-2xl font-semibold tracking-wide transition-colors",
-              !scrolled && isHome ? "text-cream" : "text-forest"
-            )}>
-              ACADIA
-            </span>
-            <span className={cn(
-              "font-sans text-[9px] md:text-[10px] tracking-[0.3em] uppercase -mt-1 transition-colors",
-              !scrolled && isHome ? "text-cream/70" : "text-charcoal-light"
-            )}>
-              Botanicals
-            </span>
-          </div>
-        </Link>
-
-        {/* Desktop nav links */}
-        <div className="hidden md:flex items-center gap-8">
-          {NAV_LINKS.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={cn(
-                'font-sans text-sm font-medium tracking-wide uppercase transition-colors relative',
-                pathname === link.href
-                  ? (!scrolled && isHome ? 'text-gold' : 'text-forest')
-                  : (!scrolled && isHome ? 'text-cream/80 hover:text-cream' : 'text-charcoal-light hover:text-forest'),
-                pathname === link.href && 'after:absolute after:bottom-[-4px] after:left-0 after:right-0 after:h-[2px] after:bg-gold'
-              )}
-            >
-              {link.label}
-            </Link>
-          ))}
-        </div>
-
-        {/* Right actions */}
-        <div className="flex items-center gap-1">
-          <Link href="/account">
-            <Button
-              variant="ghost"
-              size="icon"
-              className={cn(!scrolled && isHome && "text-cream hover:text-cream hover:bg-white/10")}
-              aria-label="Account"
-            >
-              <User className="h-5 w-5" />
-            </Button>
+    <header className="sticky top-0 z-50 bg-navy text-white shadow-lg">
+      <div className="container-campaign">
+        <nav className="flex items-center justify-between h-16 md:h-20" aria-label="Main navigation">
+          <Link href="/" className="flex items-center gap-2 font-heading font-bold text-xl md:text-2xl">
+            <span className="text-sunshine">Santos</span>
+            <span className="text-white">for Congress</span>
           </Link>
-          <Button
-            variant="ghost"
-            size="icon"
-            className={cn("relative", !scrolled && isHome && "text-cream hover:text-cream hover:bg-white/10")}
-            onClick={() => setCartOpen(true)}
-            aria-label="Shopping cart"
-          >
-            <ShoppingBag className="h-5 w-5" />
-            {itemCount > 0 && (
-              <span className="absolute -top-1 -right-1 bg-gold text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">
-                {itemCount}
-              </span>
-            )}
-          </Button>
-        </div>
-      </nav>
+
+          {/* Desktop Nav */}
+          <div className="hidden lg:flex items-center gap-6">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="text-white/90 hover:text-white font-medium transition-colors text-sm uppercase tracking-wide"
+              >
+                {link.label}
+              </Link>
+            ))}
+            <button
+              onClick={() => setLocale(locale === 'en' ? 'es' : 'en')}
+              className="flex items-center gap-1 text-white/80 hover:text-white transition-colors text-sm"
+              aria-label={`Switch to ${locale === 'en' ? 'Spanish' : 'English'}`}
+            >
+              <Globe className="w-4 h-4" />
+              {t('nav.language')}
+            </button>
+            <Link
+              href="/donate"
+              className="bg-red hover:bg-red-500 text-white font-bold py-2 px-6 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg text-sm uppercase tracking-wide"
+            >
+              {t('nav.donate')}
+            </Link>
+          </div>
+
+          {/* Mobile menu button */}
+          <div className="flex items-center gap-3 lg:hidden">
+            <Link
+              href="/donate"
+              className="bg-red hover:bg-red-500 text-white font-bold py-1.5 px-4 rounded-md transition-colors text-sm"
+            >
+              {t('nav.donate')}
+            </Link>
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="text-white p-1"
+              aria-expanded={isOpen}
+              aria-label={isOpen ? 'Close menu' : 'Open menu'}
+            >
+              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
+        </nav>
+
+        {/* Mobile Nav */}
+        {isOpen && (
+          <div className="lg:hidden pb-6 border-t border-white/20 mt-2 pt-4">
+            <div className="flex flex-col gap-3">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="text-white/90 hover:text-white font-medium py-2 text-lg"
+                  onClick={() => setIsOpen(false)}
+                >
+                  {link.label}
+                </Link>
+              ))}
+              <button
+                onClick={() => {
+                  setLocale(locale === 'en' ? 'es' : 'en');
+                  setIsOpen(false);
+                }}
+                className="flex items-center gap-2 text-white/80 hover:text-white py-2 text-lg"
+              >
+                <Globe className="w-5 h-5" />
+                {t('nav.language')}
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* Solidarity banner */}
+      <div className="bg-red text-white text-center py-1.5 text-sm font-medium">
+        <p>{CAMPAIGN.tagline} &mdash; Our campaign is powered by people, not PACs.</p>
+      </div>
     </header>
-  )
+  );
 }

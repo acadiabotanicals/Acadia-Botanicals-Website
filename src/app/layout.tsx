@@ -1,46 +1,43 @@
-import type { Metadata } from 'next'
-import './globals.css'
-import { Navbar } from '@/components/layout/Navbar'
-import { Footer } from '@/components/layout/Footer'
-import { CartDrawer } from '@/components/layout/CartDrawer'
-import { AgeVerification } from '@/components/layout/AgeVerification'
-import { EmailPopup } from '@/components/layout/EmailPopup'
-import { ChatWidget } from '@/components/chat/ChatWidget'
-import { Toaster } from '@/components/ui/toaster'
+import type { Metadata } from 'next';
+import './globals.css';
+import ClientLayout from './client-layout';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Acadia Botanicals | Premium Kratom, Kava, CBD & Mushrooms',
-    template: '%s | Acadia Botanicals',
+    default: 'Santos for Congress | NY-25 | Not Me, Us',
+    template: '%s | Santos for Congress',
   },
-  description: 'Premium lab-tested botanical products including kratom, kava, CBD, and functional mushrooms. Shop online or visit our stores in Penfield NY, Victor NY, and Stroudsburg PA.',
-  keywords: ['kratom', 'kava', 'CBD', 'functional mushrooms', 'botanicals', 'wellness', 'natural supplements'],
+  description:
+    'Maria Santos is running a grassroots, people-powered campaign for New York\'s 25th Congressional District. Funded by working people, not corporate PACs. Medicare for All, Green New Job Guarantee, Housing Justice.',
+  keywords: [
+    'Maria Santos',
+    'NY-25',
+    'Congress',
+    'Democratic Socialist',
+    'Medicare for All',
+    'Green New Deal',
+    'grassroots campaign',
+    'Rochester',
+  ],
   openGraph: {
-    title: 'Acadia Botanicals | Nature. Science. Wellness.',
-    description: 'Premium lab-tested botanical products. Shop kratom, kava, CBD, and functional mushrooms.',
-    url: 'https://acadiabotanicals.com',
-    siteName: 'Acadia Botanicals',
+    title: 'Santos for Congress | They Have the Money. We Have the People.',
+    description:
+      'A grassroots campaign for NY-25. Funded by working people, not corporate PACs.',
+    siteName: 'Santos for Congress',
     type: 'website',
   },
-}
+};
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
   return (
     <html lang="en">
-      <body className="font-sans antialiased">
-        <AgeVerification />
-        <Navbar />
-        <main className="min-h-screen">{children}</main>
-        <Footer />
-        <CartDrawer />
-        <ChatWidget />
-        <EmailPopup />
-        <Toaster />
+      <body className="antialiased">
+        <ClientLayout>{children}</ClientLayout>
       </body>
     </html>
-  )
+  );
 }
